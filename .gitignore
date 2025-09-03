@@ -1,0 +1,33 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+Lib/
+Scripts/
+include/
+pyvenv.cfg
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+.qoder/
+
+# Game logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.spec
+*.egg-info/
+
+# Distribution packages
+PAUK-Distribution/

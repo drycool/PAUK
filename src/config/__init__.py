@@ -1,0 +1,1 @@
+"""PAUK Spider Solitaire - Configuration Package"""

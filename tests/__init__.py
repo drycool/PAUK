@@ -1,0 +1,1 @@
+"""Unit tests for PAUK Spider Solitaire game."""
